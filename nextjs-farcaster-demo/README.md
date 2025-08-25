@@ -1,0 +1,1 @@
+# Warpcast Mini App - Unfollowersاین پروژه یک Mini App ساده برای Warpcast است که نشان می‌دهد چه کسانی شما را فالو نکرده‌اند.## راه‌اندازی1. در فایل `.env.local` مقدار `NEYNAR_API_KEY` را وارد کنید.2. پروژه را روی GitHub آپلود کنید.3. آن را روی Render یا Vercel دیپلوی کنید.## اجرای محلی```bashnpm installnpm run dev

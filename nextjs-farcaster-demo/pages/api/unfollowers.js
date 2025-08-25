@@ -1,0 +1,1 @@
+export default async function handler(req, res) {  // شبیه‌سازی دیتای تستی  const fakeData = [    { fid: 101, username: "user1" },    { fid: 102, username: "user2" }  ]  res.status(200).json({ users: fakeData })}
